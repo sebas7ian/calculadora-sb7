@@ -1806,14 +1806,5 @@ class SB7Division(App):
     def on_stop(self):
         self.database.close()
 
-
-if __name__ == "__main__":
-    SB7Division().run()
-
-
-if __name__ == "__main__":
-    SB7Division().run()
-
-
 if __name__ == "__main__":
     SB7Division().run()
