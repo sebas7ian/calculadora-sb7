@@ -31,8 +31,8 @@ getcontext().prec = 28
 #  TU INFORMACIÓN  (edita aquí; lo que dejes vacío no se muestra)
 # ─────────────────────────────────────────────────────────────────
 ASSET_DIR = Path(__file__).resolve().parent
-APP_NAME = "Calculadora SB7"
-APP_VERSION = "1.8"
+APP_NAME = "SB7 CALC"
+APP_VERSION = "2.1"
 BRAND = "SB7 Digital Solutions"
 AUTHOR = ""                 # ej. "Tu nombre"
 INFO_LINES = [              # ej. "WhatsApp: +57 300 000 0000"
@@ -758,7 +758,7 @@ class IconButton(KeyButton):
 #  App
 # ─────────────────────────────────────────────────────────────────
 class SB7Division(App):
-    title = "Calculadora SB7"
+    title = "SB7 CALC"
     KEYMAP = {"*": "×", "x": "×", "/": "÷", ",": "."}
 
     # ── Construcción ───────────────────────────────────────────────
